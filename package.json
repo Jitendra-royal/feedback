@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/Jitendra-royal/feedback.git",
+  "homepage": "https://Jitendra-royal.github.io/feedback",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
